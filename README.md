@@ -1,4 +1,4 @@
-# Gone Abroad
+# Gone Abroad app
 
 The world starts blank. Go somewhere and it fills in: the country, the state, the city, and the hidden gems tucked inside it.
 
